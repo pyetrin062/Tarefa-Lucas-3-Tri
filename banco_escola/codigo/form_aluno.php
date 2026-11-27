@@ -22,7 +22,7 @@
         <input type="submit" value="Cadastrar">
     </form>
 
-    <a href="index.php">Voltar</a>
+    <a href="home.php">Voltar</a>
 </body>
 </body>
 </html>

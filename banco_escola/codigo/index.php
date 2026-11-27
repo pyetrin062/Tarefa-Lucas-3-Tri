@@ -6,8 +6,14 @@
     <title>Document</title>
 </head>
 <body>
-    <a href="form_professor.php">Cadastro professor</a><br>
-    <a href="form_aluno.php">Cadastro aluno</a> <br>
-    <a href="form_turma.php">cadastro turma</a>
+     <form action="verificar_login.php" method="post">
+        E-mail: <br>
+        <input type="text" name="email"> <br><br>
+        Senha: <br>
+        <input type="text" name="senha"> <br><br>
+
+        <input type="submit" value="Logar">
+
+        <a href="form_usuario.php">Não tem conta? Crie agora!</a>
 </body>
 </html>

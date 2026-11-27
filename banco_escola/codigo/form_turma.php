@@ -58,7 +58,7 @@ $resultado_professores = mysqli_query($conexao, $sql_professores);
 
     </form>
 
-    <a href="index.php">Voltar</a>
+    <a href="home.php">Voltar</a>
         
 
 

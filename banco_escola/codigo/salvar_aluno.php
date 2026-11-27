@@ -22,11 +22,11 @@ $caminho_destino = "fotos/" . $novo_nome;
 move_uploaded_file($caminho_temporario, $caminho_destino);
 
 $sql = "INSERT INTO aluno (nome, idade, endereco, senha_aluno, foto) 
-VALUES ('?', '?', '?', '?', '?')";
+VALUES (?, ?, ?, ?, ?)";
 
 $stmt = mysqli_prepare($conexao, $sql);
 mysqli_stmt_bind_param($stmt, "sssss", $nome, $idade, $endereco, $senha_nova, $novo_nome );
 mysqli_stmt_execute($stmt);
 
-header("Location: index.php");
+header("Location: home.php");
 ?>

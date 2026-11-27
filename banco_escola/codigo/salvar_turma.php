@@ -13,5 +13,5 @@ $stmt = mysqli_prepare($conexao, $sql);
 mysqli_stmt_bind_param($stmt, "sii", $nome_turma, $aluno, $professor);
 mysqli_stmt_execute($stmt);
 
-header("Location: index.php");
+header("Location: home.php");
 ?>

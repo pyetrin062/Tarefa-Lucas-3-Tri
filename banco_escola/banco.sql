@@ -20,6 +20,18 @@
   -- -----------------------------------------------------
   -- Table `banco_escola`.`aluno`
   -- -----------------------------------------------------
+CREATE TABLE IF NOT EXISTS `banco_escola`.`usuario` (
+  `idusuario` INT NOT NULL AUTO_INCREMENT,
+  `nome` VARCHAR(100) NOT NULL,
+  `apelido` VARCHAR(120) NOT NULL,
+  `email` VARCHAR(120) NOT NULL,
+  `senha` VARCHAR(200) NOT NULL,
+  `foto` VARCHAR(200) NOT NULL,
+  PRIMARY KEY (`idusuario`),
+  UNIQUE INDEX `email_UNIQUE` (`email` ASC) VISIBLE,
+  UNIQUE INDEX `apelido_UNIQUE` (`apelido` ASC) VISIBLE)
+ENGINE = InnoDB;
+
   CREATE TABLE IF NOT EXISTS `banco_escola`.`aluno` (
     `idaluno` INT AUTO_INCREMENT PRIMARY KEY,
     `nome` VARCHAR(100) NOT NULL,
