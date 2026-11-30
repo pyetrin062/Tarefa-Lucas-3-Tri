@@ -23,5 +23,5 @@ $sql = "INSERT INTO usuario (nome, apelido, email, senha, foto) VALUES ('$nome',
 
 mysqli_query($conexao, $sql);
 
-header("Location: home.php");
+header("Location: index.php");
 ?>
