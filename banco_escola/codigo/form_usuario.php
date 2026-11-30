@@ -9,8 +9,6 @@
     <form action="salvar_usuario.php" method="post" enctype="multipart/form-data">
         Nome: <br>
         <input type="text" name="nome"> <br><br>
-        Apelido: <br>
-        <input type="text" name="apelido"> <br><br>
         E-mail: <br>
         <input type="text" name="email"> <br><br>
         Senha: <br>
