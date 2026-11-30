@@ -11,6 +11,8 @@
         <input type="text" name="nome"> <br><br>
         E-mail: <br>
         <input type="text" name="email"> <br><br>
+        apelido: <br>
+        <input type="text" name="apelido"> <br><br>
         Senha: <br>
         <input type="text" name="senha"> <br><br>
         Foto: <br>
