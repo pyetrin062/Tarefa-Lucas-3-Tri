@@ -18,11 +18,11 @@ $resultado = mysqli_query($conexao, $sql);
 <table>
     <tr>
         <th>ID</th>
-        <th>Foto</th>
         <th>Nome</th>
         <th>Disciplina</th>
         <th>Telefone</th>
         <th>Ação</th>
+        <th>Foto</th>
     </tr>
 
     <?php while ($professor = mysqli_fetch_assoc($resultado)) {
@@ -30,20 +30,18 @@ $resultado = mysqli_query($conexao, $sql);
     echo "<tr>";
         echo "<td>" . $professor['idprofessor'] . "</td>";
 
-        echo "<td>";
-            echo "<img src='fotos/" . htmlspecialchars($professor['foto']) . "'>";
-        echo "</td>";
-
+        
         echo "<td>" . htmlspecialchars($professor['nome']) . "</td>";
         echo "<td>" . htmlspecialchars($professor['disciplina']) . "</td>";
-
+        
         echo "<td>" . htmlspecialchars($professor['telefone']) . "</td>";
-
+        
         echo "<td>";
-            echo "<a href='editar_professor.php?id=" . $professor['idprofessor'] . "'>";
-                echo "Editar";
-            echo "</a>";
-        echo "</td>";
+            echo "<a href='editar_professor.php?id=" . $professor['idprofessor'] . "'>Editar</a>";        
+            echo "</td>";
+            echo "<td>";
+            echo "<img src=\"fotos/" . htmlspecialchars($professor['foto']) . "\" width=\"150\" height=\"120\">";            
+            echo "</td>";
     echo "</tr>";
 
         }

@@ -55,8 +55,7 @@ if (!$professor) {
     echo "<br><br>";
 
     echo "Foto atual:<br>";
-    echo "<img src=\"fotos/" . htmlspecialchars($professor['foto']) . "\" width=\"100\">";
-    echo "<br><br>";
+    echo "<img src=\"fotos/" . htmlspecialchars($professor['foto']) . "\" width=\"150\">";    echo "<br><br>";
 
     echo "Alterar foto:<br>";
     echo "<input type=\"file\" name=\"foto\" accept=\"image/*\">";

@@ -18,11 +18,11 @@ $resultado = mysqli_query($conexao, $sql);
 <table>
     <tr>
         <th>ID</th>
-        <th>Foto</th>
         <th>Nome</th>
         <th>Idade</th>
         <th>Endereço</th>
         <th>Ação</th>
+        <th>Foto</th>
     </tr>
 
     <?php while ($aluno = mysqli_fetch_assoc($resultado)) { 
@@ -40,7 +40,7 @@ $resultado = mysqli_query($conexao, $sql);
         echo "<td>" . htmlspecialchars($aluno['endereco']) . "</td>";
 
         echo "<td>";
-            echo "<a href='editar_aluno.php?id=" . $aluno['idaluno'] . "'>";
+             echo "<a href='editar_aluno.php?id=" . $aluno['idaluno'] . "'>";
                 echo "Editar";
             echo "</a>";
         echo "</td>";
